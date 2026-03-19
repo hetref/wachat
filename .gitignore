@@ -1,0 +1,5 @@
+node_modules
+
+apps/api/.env
+apps/crm/.env
+packages/db/.env
